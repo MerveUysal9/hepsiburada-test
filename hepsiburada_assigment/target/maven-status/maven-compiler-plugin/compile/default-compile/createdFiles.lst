@@ -1,0 +1,5 @@
+pages\BasePage.class
+pages\ProductListPage.class
+pages\ProductDetailPage.class
+pages\CartPage.class
+pages\HomePage.class
